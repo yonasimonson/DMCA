@@ -162,10 +162,11 @@ body {
 }
 
 @media (min-width: 48rem) {
-  .home-intro .home-title {
-    transform: rotate(-4deg);
-    transform-origin: left center;
-  }
+    .home-intro .home-title {
+        transform: rotate(-4deg);
+        padding-inline-start: 0.5rem;
+        transform-origin: left center;
+    }
 }
 
 @media (max-width: 47.999rem) {
